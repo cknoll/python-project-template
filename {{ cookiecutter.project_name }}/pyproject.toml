@@ -32,7 +32,7 @@ classifiers=[
 # note: `include-package-data = true` by default in pyproject.toml
 where = ["src"]
 
-# siginificantly speed up pytest
+# significantly speed up pytest
 [tool.pytest.ini_options]
 testpaths = [ "tests"]
 
