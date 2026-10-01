@@ -14,7 +14,7 @@ This repository holds the basic directory layout for new python projects as a te
 - Install cookiecutter e.g. via `pip install cookiecutter`
 - Go to the directory where you want to create the new package
 - Run `cookiecutter <path-to-this-template-repo>`
-    - The package directory is `src/<package_name>` where `<package_name>` is `project_name` with `-`, `.` and spaces replaced by `_` (to make it importable).
+    - The package directory is `src/<package_name>` where `<package_name>` is `project_name` lowercased and with `-`, `.` and spaces replaced by `_` (to make it importable).
     - The post-generation hook appends the patterns from the environment variable `GIT_IGNORE_CONTENT` (one pattern per line; whitespace separated if there are no line breaks) to `.gitignore`, runs `git init` and creates a first commit.
 - Check `pyproject.toml`.
 - Add your source. a) Either to `src/<package_name>/core.py` or b) to your own separate file(s).
