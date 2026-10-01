@@ -26,7 +26,7 @@ classifiers=[
 # Homepage = "..."
 
 [project.scripts]
-{{ cookiecutter.project_name }} = "{{ cookiecutter.project_name }}.cli:main"
+{{ cookiecutter.project_name }} = "{{ cookiecutter.__package_name }}.cli:main"
 
 [tool.setuptools.packages.find]
 # note: `include-package-data = true` by default in pyproject.toml
@@ -39,4 +39,4 @@ testpaths = [ "tests"]
 # see https://setuptools.pypa.io/en/latest/userguide/pyproject_config.html#attr
 [tool.setuptools.dynamic]
 dependencies = {file = ["requirements.txt"]}
-version = {attr = "{{ cookiecutter.project_name }}.__version__"}
+version = {attr = "{{ cookiecutter.__package_name }}.__version__"}

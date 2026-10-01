@@ -1,5 +1,6 @@
 {
     "project_name": "my_new_project",
     "author_name": "Foo Bar",
-    "author_email": "firstname.lastname@domain.org"
+    "author_email": "firstname.lastname@domain.org",
+    "__package_name": "{{ cookiecutter.project_name | replace('-', '_') | replace(' ', '_') | replace('.', '_') }}"
 }
